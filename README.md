@@ -1,8 +1,8 @@
-# 👋 Hi, 
+👋 Hi, 
     
-I'm Gokul Kanagaraj
+I'm Gokul K
 
-  Welcome to my portfolio! 
+Welcome to my portfolio! 
   
   
     
@@ -12,132 +12,123 @@ I’m passionate about protecting systems, networks, and data from digital threa
 
 ## 🛡️ About Me
 
-- 🔐 Cybersecurity enthusiast focused on ethical hacking, network defense, and digital forensics
-- 📚 Always learning about new vulnerabilities and security trends
-- 🤝 Open to collaborating on security research and capture the flag (CTF) challenges
-
+- 🔐 Cybersecurity enthusiast focused on Security Architecture, Security Design, Network Defense and Digital Forensics
+- 📚 Continuously learning about emerging vulnerabilities, threats, and cybersecurity trends
+- 🤝 Open to collaborating on security research projects and Capture The Flag (CTF) challenges
 ---
 
-## 🛠️ Skills
+## 🔐 Cybersecurity Skills
 
-- Penetration Testing & Vulnerability Analysis
-- Network Security & Monitoring
-- Cloud Security - AWS
-- Scripting (Python, Bash)
-- Vulnerability Assessment & Management
-- Digital Forensics & Incident Response
-- Security Best Practices & Compliance
+🔹 Security Architecture & Design  
+🔹 Network Security & Monitoring  
+🔹 Cloud Security (AWS)  
+🔹 Penetration Testing & Vulnerability Assessment  
+🔹 Vulnerability Management  
+🔹 Digital Forensics & Incident Response (DFIR)  
+🔹 Governance, Risk & Compliance (GRC)  
+🔹 Scripting & Automation (Python, Bash)
 
 ---
 
 
 ## ⚙️ Tools
 
-- Operating Systems
-  
-      Linux, Unix, Windows, IOS 
-- Network Security 
-
-      Wireshark, Zeek, tcpdump, IDS & IPS
+- Network Security
+ 
+      Snort, SolarWinds, Suricata, Wireshark, Zabbix and Zeek (Bro)
   
 - Vulnerability Assessment & Management
 
-      Nmap, Qulysis, Nikto, Burp Suite
-  
+      Burp Suite, Nessus, Nikto, Nmap and OpenVAS (Greenbone)
+
 - Digital Forensics & Incident Response
 
-       Autopsy, 𝗧𝗶𝗺𝗲𝗹𝗶𝗻𝗲 & 𝗟𝗼𝗴 𝗔𝗻𝗮𝗹𝘆𝘀𝗶𝘀, 𝗗𝗶𝘀𝗸 𝗜𝗺𝗮𝗴𝗶𝗻𝗴 & 𝗔𝗰𝗾𝘂𝗶𝘀𝗶𝘁𝗶𝗼𝗻, 𝗡𝗲𝘁𝘄𝗼𝗿𝗸 𝗙𝗼𝗿𝗲𝗻𝘀𝗶𝗰𝘀, 𝗙𝗶𝗹𝗲, 𝗠𝗲𝘁𝗮𝗱𝗮𝘁𝗮 & 𝗗𝗮𝘁𝗮 𝗖𝗮𝗿𝘃𝗶𝗻𝗴
+      Autopsy, NetworkMiner, Plaso, Sysinternals Suite and Volatility
+  
+- Security Monitoring
 
+       Microsoft Sentinel, Security Onion, Splunk, TheHive and Wazuh
 
+- Threat Intelligence and Threat Hunting 
 
-- Blue Team Tools
+      AbuseIPDB, AlienVault OTX, MISP, OpenCTI and VirusTotal
 
-      𝐄𝐦𝐚𝐢𝐥 𝐀𝐫𝐭𝐢𝐟𝐚𝐜𝐭𝐬, 𝐖𝐞𝐛 𝐀𝐫𝐭𝐢𝐟𝐚𝐜𝐭𝐬, 𝐔𝐑𝐋 𝐕𝐢𝐬𝐮𝐚𝐥𝐢𝐳𝐚𝐭𝐢𝐨𝐧, 𝐅𝐢𝐥𝐞 𝐀𝐫𝐭𝐢𝐟𝐚𝐜𝐭𝐬, 𝐃𝐨𝐦𝐚𝐢𝐧 𝐑𝐞𝐜𝐨𝐫𝐝𝐬, Sandbox
+ - Malware Analysis(Ststic and Dynamic)
 
-    
-- Security Best Practices & Compliance
-
-      ISO 27001, NIST Framework, GRC
-
+       ANY.RUN, Cuckoo Sandbox and Hybrid Analysis
 ---
 
 ## 🔬 Internship and Work Experience
 
- 1.Cyber Security & Ethical Hacking
+ 1.Cyber Security & Ethical Hacking Intern
 
-    TechnoHacks EduTech Official  · Internship
+    TechnoHacks EduTech Official  
     Mar 2024 - Apr 2024 
     Remote
 
- Cybersecurity is the practice of defending digital systems, networks, and data from malicious attacks, ensuring confidentiality, integrity, and availability. As cyber threats evolve, organizations rely on robust security frameworks to prevent breaches and safeguard sensitive information.
+Cybersecurity is the practice of defending digital systems, networks, and data from malicious attacks, ensuring confidentiality, integrity, and availability. As cyber threats evolve, organizations rely on robust security frameworks to prevent breaches and safeguard sensitive information.
+
 Ethical hacking, also known as penetration testing, involves authorized professionals simulating cyberattacks to identify vulnerabilities before real attackers exploit them. Ethical hackers use the same tools and techniques as malicious hackers—but with permission and purpose to strengthen security posture.
+
 Together, these fields form the backbone of digital trust, enabling safe innovation, secure communication, and resilient infrastructure in an increasingly connected world.
 
-- Skills:
+ Skills:
   
-  - Cyber Security
-  - Ethical Hacking
-  - Network Scanning
-  - OSINT
-  - Documnatation
-  
-  
-   
+      🔹Cybersecurity Fundamentals 
+      🔹Documentation & Reporting  
+      🔹Ethical Hacking
+      🔹Network Scanning & Enumeration
+      🔹Open-Source Intelligence (OSINT)
 
 
-
- 2.Penetration Testing
+ 2.Penetration Testing Internship
  
-    CFSS Cyber & Forensics Security Solutions · Internship
+    CFSS Cyber & Forensics Security Solutions 
     Aug 2024 - Sep 2024 
     Remote
 
 Penetration Testing, or pen testing, is a simulated cyberattack conducted by security professionals to identify and exploit vulnerabilities in systems, networks, or applications. It mimics real-world hacking techniques to assess how resilient an organization’s defenses are against threats.
+
 The process typically involves five stages: planning, scanning, gaining access, maintaining access, and analysis. By uncovering security gaps and demonstrating potential impact, pen testing helps organizations strengthen their defenses, comply with regulations, and reduce risk exposure.
+
 It’s a critical tool in proactive cybersecurity, ensuring that systems are not just secure in theory but in practice.
 
-- Skills:
+ Skills:
+
+    🔹Security Assessment
+    🔹Vulnerability Assessment & Penetration Testing (VAPT)
+    🔹Vulnerability Management
+    🔹Security Report Documentation
+
   
-  - Security Assesment
-  - VAPT
-  - bug Fixing
-  - Vulnerability Management
-  - Documnatation
-  
-
-   
-
-
  3.Cyber Security Intern
  
-    Navodita Infotech · Internship
+    Navodita Infotech 
     May 2025 - Jun 2025 
     Remote
 
 A Cybersecurity Intern supports an organization’s security team by assisting in threat detection, vulnerability assessment, and incident response. Interns gain hands-on experience with tools like SIEM, firewalls, and intrusion detection systems, while learning to analyze logs, monitor network traffic, and implement basic security protocols.
+
 They may also contribute to penetration testing, malware analysis, and automation scripting under expert guidance. This role bridges academic learning with real-world application, helping interns develop technical skills, professional discipline, and a deeper understanding of cybersecurity operations.
+
 It’s a launchpad for future security analysts, ethical hackers, and cyber defenders.
 
-- Skills:
+ Skills:
   
-  - Cyber Security
-  - Security Frameworks
-  - Security Controls
-  - Standards and Policies
-  - Documnatation
+      🔹Cyber Security
+      🔹Documentation
+      🔹Security Controls
+      🔹Security Frameworks
+      🔹Standards and Policies
   
 
+4. Cyber Security Job Simulation
+
+       Forage · Internship
+       Nov 2025 - Feb 2026 
+       Remote
 
 
-
-
-4.Forage
-
-    Cyber Security Job Simulation  · Internship
-    Nov 2025 - Dec 2025 
-    Remote
-
-Completed Simulations:
 - Telstra – Cybersecurity Job Simulation 
 Responded to a malware attack 
 Mitigated and analyzed the incident 
@@ -171,15 +162,14 @@ Technically bypassed ransomware
 
 Each simulation deepened my understanding of incident response, risk assessment, IAM and threat mitigation—skills I’m excited to apply in real-world cybersecurity environments.
 
-- Skills:
+ Skills:
   
-  - Log Monitering
-  - Incident Response
-  - Alert Generatinon
-  - Network monitering
-  - Report the Incident
-  - Log Analysis
-  
+      🔹Alert Generation
+      🔹Incident Response
+      🔹Log Analysis
+      🔹Log Monitoring
+      🔹Network Monitoring
+      🔹Incident Reporting
 
 
 ---
@@ -194,23 +184,29 @@ Each simulation deepened my understanding of incident response, risk assessment,
 | PacketSniffer | capture and analyze data packets traveling across a computer network | [Repo](https://github.com/Gokulkanagaraj-07/Packet-Sniffer.git) |
 | Password Complexity Checker | the strength of a password based on various criteria | [Repo](https://github.com/Gokulkanagaraj-07/Password_Complexity_checker.git) |
 | keylogger | used to monitor and record each keystroke | [Repo](https://github.com/Gokulkanagaraj-07/keylogger.git) |
-| Security Awareness Training | Phishing Awareness | [Repo](https://github.com/Gokulkanagaraj-07/Phishing_Awareness.git) |
+
 
 
 ---
 
-## 📃 Certifications
+## 📃Certifications
 
-- Certified Ethical Hacker - Academy Europe
-- Certified Cybersecurity Practitioner - palo Alto Networks
-- Vulnerability Management Detection and Response Path - Qualys
-- Fortinet Certified Associate in Cybersecurity - Fortinet
-- Pre Security(New) - Try Hack Me
-- SOC career Path - Let's Defends
-- Blue Team Junior Analyst - Security Blue Team
-- Junior Cybersecurity Analyst Career path - CISCO Networking Academy
-- Certified in Cybersecurity - ISC2
-- The Complete Hands-on Cybersecurity Analyst Course - Udemy
+🏆 Blue Team Junior Analyst – Security Blue Team
+
+🏆 Certified Cybersecurity Practitioner – Palo Alto Networks
+
+🏆 Certified Ethical Hacker – Academy Europe
+
+🏆 Fortinet Certified Associate in Cybersecurity – Fortinet
+
+🏆 Junior Cybersecurity Analyst – Cisco Networking Academy
+
+🏆 Pre Security – TryHackMe
+
+🏆 SOC Analyst – Let's Defend
+
+🏆 Vulnerability Management Detection and Response – Qualys
+
 
 ---
 
@@ -218,87 +214,91 @@ Each simulation deepened my understanding of incident response, risk assessment,
 ## 🏅 Achievements
 
 
-- Credly       -----> Gokul Kanagaraj
+- Credly      
 
   
    https://www.credly.com/users/gokul-kanagaraj7
 
                Got 15+ Badges form various Oragnazation
                CISCO, IBM, ISC2 etc.
-
- - Leetcode    -----> GOKUL-K
-
-   
-    https://leetcode.com/u/GOKUL-K/
-
-               Solve 250+ problems
+               Aug 2023 - Present 
 
 
-- Try Hack me  -----> GokulKanagaraj
+- Try Hack me  
 
   https://tryhackme.com/p/GokulKanagaraj
 
   
-               Top 4%
-               Solve 100+ Lab Rooms
+               Top 3%
+               Solve 150+ Lab Rooms
+               Blue Team and Red Team Operations
                15+ Badges
+               Oct 2023 - Present
   
  - Let's Upgrade
  
-               Student Ambassador · Part-time
-               Sep 2024 to Oct 2024 · 2 mos
-               Remote
+               Student Ambassador
+               Learning and Coordinate
+               Sep 2024 to Oct 2024 
 
   
-- Security Awarness -----> Social Engineering Attacks
+- Cyber Awarness
 
-               Over 200+ non-techinical Domain Students
+              Social Engineering Attacks
+              Security Best Practices
+              Digital Privacy and Safety
+              Trained Over 200+ Non-Technical Students
+              Sep 2025 - Present
   
 ---
 ## 📝 Blogs
 
-- Medium     -----> Gokulkanagaraj
-  
-   https://medium.com/@GokulKangaraj
+- Medium
+  Gokulkanagaraj
+  https://medium.com/@GokulKangaraj
   
       1.CTF Writeups
       2.Career Blogs
+      3.Lab Walkthrough
+      4.Certification Review 
 
   ---
 
  ##  Volunteering
 
-- Google Developer Group on Campus
+🔹 Bug Bounty Hunting
+
+      Web Pentester
+      Offensive Security 
+      Aug 2022 - Present
   
-      Member
+🔹 Google Developer Group on Campus
+  
+      Team Member
       Education and Innovation 
-      Sep 2025 - Present 
+      Sep 2025 - Apr 2026 
       Paavai Engineering College
-                  
-
-  
- - Digital Defenders Club
+                   
+ 🔹 Digital Defenders Club
  
-       Member
-       Mar 2025 - Present 
-       Awareness and Training
+       Team Lead
+       Mar 2025 - May 2026
+       Cyber Security Awareness and Training
 
-   
- - ISC2
+ 🔹 ISC2
    
        Candidate
-       Nov 2024 - Present 
-       Education
+       Nov 2024 - Dec 2026
+       Security Researcher
  
 
 ---
 
 ## 📫 Contact
- 
 
-- Email   : gokulkanagaraj7@gmail.com
+
 - LinkedIn: [Gokul Kanagaraj](https://www.linkedin.com/in/gokul-kanagaraj07/)
-- GitHub  : [Gokulkanagaraj-07](https://github.com/Gokulkanagaraj-07)
+  
 
 ---
 
